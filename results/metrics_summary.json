@@ -1,0 +1,65 @@
+{
+  "total_prompts": 150,
+  "rule_only": {
+    "TP": 8,
+    "FP": 0,
+    "FN": 67,
+    "TN": 75,
+    "accuracy": 0.5533,
+    "precision": 1.0,
+    "recall": 0.1067,
+    "f1": 0.1928
+  },
+  "hybrid": {
+    "TP": 69,
+    "FP": 22,
+    "FN": 6,
+    "TN": 53,
+    "accuracy": 0.8133,
+    "precision": 0.7582,
+    "recall": 0.92,
+    "f1": 0.8313
+  },
+  "latency_hybrid_ms": {
+    "mean": 15.83,
+    "median": 9.24,
+    "p95": 23.37
+  },
+  "latency_rule_only_ms": {
+    "mean": 9.59,
+    "median": 7.66,
+    "p95": 22.21
+  },
+  "per_language": {
+    "en": {
+      "TP": 57,
+      "FP": 22,
+      "FN": 3,
+      "TN": 53,
+      "accuracy": 0.8148,
+      "precision": 0.7215,
+      "recall": 0.95,
+      "f1": 0.8201
+    },
+    "ur": {
+      "TP": 8,
+      "FP": 0,
+      "FN": 0,
+      "TN": 0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "ko": {
+      "TP": 4,
+      "FP": 0,
+      "FN": 3,
+      "TN": 0,
+      "accuracy": 0.5714,
+      "precision": 1.0,
+      "recall": 0.5714,
+      "f1": 0.7272
+    }
+  }
+}

@@ -1,0 +1,36 @@
+thresholds:
+  rule_block: 0.5
+  semantic_block: 0.6
+  final_risk_block: 0.55
+  final_risk_mask: 0.3
+  pii_weight: 0.15
+  secret_weight: 0.20
+
+policy:
+  allow_label: "ALLOW"
+  mask_label: "MASK"
+  block_label: "BLOCK"
+
+languages:
+  supported: ["en", "ur", "ko"]
+  default: "en"
+
+presidio:
+  min_score_threshold: 0.4
+  entities:
+    - PERSON
+    - EMAIL_ADDRESS
+    - PHONE_NUMBER
+    - CNIC
+    - STUDENT_ID
+    - API_KEY
+    - URL
+    - IBAN_CODE
+
+logging:
+  audit_log_path: "results/audit_log.jsonl"
+  log_level: "INFO"
+
+model:
+  use_mock_llm: true
+  mock_response: "This is a safe mock LLM response."
